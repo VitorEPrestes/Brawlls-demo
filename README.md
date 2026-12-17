@@ -19,6 +19,14 @@ Simulador de batalhas em que cada lutador é uma bola com uma arma. Você monta 
 
 <p align="center"><img src="imagens/menu.png" width="560" alt="Menu de montagem da partida"></p>
 
+## Inspiração
+
+O Brawlls foi inspirado nos vídeos do canal [Earclacks](https://www.youtube.com/@Earclacks) no YouTube, em que bolas com armas lutam entre si. Vale a pena conhecer o canal.
+
+## Sobre o código
+
+O código deste projeto ainda não está aberto. Pretendo liberá-lo em algum momento, para que outras pessoas possam fazer a própria versão usando a minha como base.
+
 ## Tecnologias
 
 Godot 4.6 e GDScript.
